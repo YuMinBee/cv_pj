@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 배포/이동용 복사본 (루트 파일과 중복)
+cv_lab_transfer/
+cv_pj_portable/
+lab01_shared/
+lab02_shared/
+*.zip
+
+# 실행 결과물 (README용 결과는 docs/images에 따로 보관)
+outputs/
+
+# 사용하지 않는 코드/모델
+not_use/
+models/
+
+# 에디터/OS
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
